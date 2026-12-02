@@ -1,0 +1,6 @@
+# NIGHTRO WebGL 011 배포 기록
+
+- 011 릴리스 태그는 `webgl-011-20261202`이며 배포 자산은 `Build_011.zip`이다.
+- 첫 배포는 Actions에서 성공했지만 공개 페이지가 이전 빌드를 반환했다. 두 작업은 서로 다른 아티팩트를 같은 Pages 빌드 버전으로 제출했다. 이 배포 기록 커밋에서 같은 011 릴리스 태그로 Pages 워크플로를 다시 실행한다.
+
+[011 릴리스](https://github.com/parkkm1110-creator/NIGHTRO-WebGL/releases/tag/webgl-011-20261202) · [첫 배포 실행](https://github.com/parkkm1110-creator/NIGHTRO-WebGL/actions/runs/46903072204)
