@@ -10,3 +10,8 @@
 - Release tag: `webgl-014-20261203`
 - Asset (`Build_011.zip` from `BuildTest/014`): 400904799 bytes, SHA-256 `8DEAB187351B72A547D30668EAAE813D64F9C9C7412D08F42D6974A459D24A60`
 - Fix: `CSREngineAudioPlayer` WebGL loop defer during `AudioListener.pause` and loop re-arm on pause release.
+
+
+## 2026-12-03 Build 016 재배포 (정상 에디터 재빌드 — 모바일 열간 입력 + 엔진음 핫픽스 통합)
+- Release tag: `webgl-016-20261203`
+- Asset (`Build_011.zip` from `BuildTest/016`, Missing Scripts=0, Errors=0): 400905952 bytes, SHA-256 `A4FC6886864B3D9B6EAB89D85F70F946C17838FDDB4565BDCE9B57B54F8330AD`
